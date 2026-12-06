@@ -1,0 +1,170 @@
+[
+  {
+    "emoji": "🕵️‍♂️",
+    "label": "CBI",
+    "image": "stickers/cbi.png",
+    "audio": "movie_dialogues/cbi.mp3"
+  },
+  {
+    "emoji": "👴",
+    "label": "Anjooran",
+    "image": "stickers/anjooran.png",
+    "audio": "movie_dialogues/anjooran.mp3"
+  },
+  {
+    "emoji": "🤥",
+    "label": "Cheating",
+    "image": "stickers/cheating.png",
+    "audio": "movie_dialogues/cheating.mp3"
+  },
+  {
+    "emoji": "💡",
+    "label": "I Am the Answer",
+    "image": "stickers/iamthe_answer.png",
+    "audio": "movie_dialogues/iamthe answer.mp3"
+  },
+  {
+    "emoji": "🎬",
+    "label": "Nadeshan",
+    "image": "stickers/nadeshan.png",
+    "audio": "movie_dialogues/nadeshan.mp3"
+  },
+  {
+    "emoji": "👉",
+    "label": "Ramabadrane Thalliyavan",
+    "image": "stickers/ramabadrane_thalliyavan.png",
+    "audio": "movie_dialogues/ramabadrane_thalliyavan.mp3"
+  },
+  {
+    "emoji": "👮",
+    "label": "Varanam Induchhodan",
+    "image": "stickers/varanam_induchhodan.png",
+    "audio": "movie_dialogues/varanam_induchhodan.mp3"
+  },
+  {
+    "emoji": "💍",
+    "label": "Kalyana Raman",
+    "image": "stickers/kalyana_raman.png",
+    "audio": "movie_dialogues/kalyana_raman.mp3"
+  },
+  {
+    "emoji": "🌸",
+    "label": "Nandanam",
+    "image": "stickers/nandanam.png",
+    "audio": "movie_dialogues/nandanam.mp3"
+  },
+  {
+    "emoji": "💕",
+    "label": "Premam",
+    "image": "stickers/premam.png",
+    "audio": "movie_dialogues/premam.mp3"
+  },
+  {
+    "emoji": "🎉",
+    "label": "Innu Vishu",
+    "image": "stickers/innuvishu.png",
+    "audio": "movie_dialogues/innuvishu.mp3"
+  },
+  {
+    "emoji": "🥁",
+    "label": "Beat 1",
+    "image": "stickers/beat1.png",
+    "audio": "movie_dialogues/beat1.mp3"
+  },
+  {
+    "emoji": "🎭",
+    "label": "Mohanlal 1",
+    "image": "stickers/mohanlal1.png",
+    "audio": "movie_dialogues/mohanlal1.mp3"
+  },
+  {
+    "emoji": "😎",
+    "label": "Madhvan 1",
+    "image": "stickers/madhvan1.png",
+    "audio": "movie_dialogues/madhvan1.mp3"
+  },
+  {
+    "emoji": "🕺",
+    "label": "Punjab 2",
+    "image": "stickers/punjab2.png",
+    "audio": "movie_dialogues/punjab2.mp3"
+  },
+  {
+    "emoji": "🎶",
+    "label": "Punjabi 1",
+    "image": "stickers/punjabi1.png",
+    "audio": "movie_dialogues/punjabi1.mp3"
+  },
+  {
+    "emoji": "🎤",
+    "label": "Madhvan",
+    "image": "stickers/madhvan.png",
+    "audio": "movie_dialogues/madhvan.mp3"
+  },
+  {
+    "emoji": "👑",
+    "label": "Kuberan",
+    "image": "stickers/kuberan.png",
+    "audio": "movie_dialogues/kuberan.mp3"
+  },
+  {
+    "emoji": "🐯",
+    "label": "Pulival",
+    "image": "stickers/pulival1.png",
+    "audio": "movie_dialogues/pulival1.mp3"
+  },
+  {
+    "emoji": "🏡",
+    "label": "Vellanakalude Naadu 2",
+    "image": "stickers/vellanakalude_naadu_2.png",
+    "audio": "movie_dialogues/vellanakalude_naadu_2.mp3"
+  },
+  {
+    "emoji": "🏠",
+    "label": "Vellanakalude Naadu 1",
+    "image": "stickers/vellanakalude_naadu_1.png",
+    "audio": "movie_dialogues/vellanakalude_naadu_1.mp3"
+  },
+  {
+    "emoji": "🔊",
+    "label": "Dialogue 1",
+    "image": "stickers/dialogue1.png",
+    "audio": "movie_dialogues/dialogue1.mp3"
+  },
+  {
+    "emoji": "✨",
+    "label": "Thilakkam",
+    "image": "stickers/thilakkam.png",
+    "audio": "movie_dialogues/thilakkam.mp3"
+  },
+  {
+    "emoji": "😄",
+    "label": "Nagendran",
+    "image": "stickers/nagendran.png",
+    "audio": "movie_dialogues/nagendran.mp3"
+  },
+  {
+    "emoji": "🎙️",
+    "label": "Pyari",
+    "image": "stickers/malayalam_dialog_18.png",
+    "audio": "movie_dialogues/malayalam_dialog_18.mp3"
+  },
+  {
+    "emoji": "🎙️",
+    "label": "Ramanan",
+    "image": "stickers/malayalam_dialog_15.png",
+    "audio": "movie_dialogues/malayalam_dialog_15.mp3"
+  },
+  {
+    "emoji": "🎙️",
+    "label": "Leelakrishna",
+    "image": "stickers/malayalam_dialog_13.png",
+    "audio": "movie_dialogues/malayalam_dialog_13.mp3"
+  },
+  {
+    "emoji": "🎙️",
+    "label": "Srank",
+    "image": "stickers/malayalam_dialog_11.png",
+    "audio": "movie_dialogues/malayalam_dialog_11.mp3"
+  }
+]
